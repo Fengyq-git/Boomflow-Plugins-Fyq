@@ -6,7 +6,7 @@
 
 | 插件 | 功能 | 兼容环境 | 源码版本 |
 | --- | --- | --- | --- |
-| [Capture NC 与变种 BOM](plugins/fyqflow.capture-nc-variant-bom/) | NC 标记、多分部联动、CIS 变种装配与 BOM 导出 | BoomFlow ≥ 0.4.6（完整操作），Capture CIS 17.4 | [V1.0.0](https://github.com/Fengyq-git/Boomflow-Plugins-Fyq/releases/tag/capture-nc-variant-bom-v1.0.0) |
+| [Capture NC 与变种 BOM](plugins/fyqflow.capture-nc-variant-bom/) | NC 标记、多分部联动、CIS 变种装配与 BOM 导出 | BoomFlow ≥ 0.4.6（完整操作），Capture CIS 17.4 | [V1.0.0](https://github.com/Fengyq-git/Boomflow-Plugins-Fyq/releases/tag/capture-nc-variant-bom-v1.0.0-r1) |
 
 ## 安装
 
