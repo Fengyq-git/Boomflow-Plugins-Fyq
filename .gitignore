@@ -1,0 +1,15 @@
+*.bfpkg
+.bfpm-preview/
+dist/
+*.log
+*.bak
+*.dsn
+*.DSN
+*.opj
+*.OPJ
+*.brd
+*.BRD
+*.xlsx
+*.csv
+.vscode/
+.trae/
